@@ -1,43 +1,89 @@
 import { signal } from '@preact/signals'
 import { restSound } from '../data/settings'
+import { haptic } from './m3'
 
 /**
- * The rest stopwatch. Stores when rest started, not a countdown: iOS pauses web apps in the background,
- * so the time shown after coming back is still right. Alerts only fire while the app is on screen.
+ * The rest stopwatch, a port of Android RestClock: starts on each logged set, Stop keeps the time for the
+ * next set, the timer button toggles it. Stores when rest started, not a countdown: iOS pauses web apps in the
+ * background, so the time shown after coming back is still right. "Rest done" only sounds while the app is open.
  */
-export interface Rest { startedAt: number; minSec: number | null; maxSec: number | null; sessionId: string }
+export interface Rest {
+  sessionId: string
+  startedAt: number | null
+  /** Rest measured by the last stop, saved on the next set logged. */
+  pendingSeconds: number | null
+  /** Rest guide of the card whose timer ran last, e.g. "2–3 min". */
+  guide: string | null
+  /** Seconds after which "rest done" sounds (the low end of the card's rest guide). */
+  target: number | null
+}
 const KEY = 'rest'
 const load = (): Rest | null => { try { return JSON.parse(localStorage.getItem(KEY) ?? 'null') } catch { return null } }
 export const rest = signal<Rest | null>(load())
 export const now = signal(Date.now())
+let alerted = false
 
-let chimed = 0 // 1 after the min chime, 2 after the max chime
-export function startRest(r: Rest) { rest.value = r; chimed = 0; localStorage.setItem(KEY, JSON.stringify(r)); unlockAudio() }
-export function stopRest() { rest.value = null; localStorage.removeItem(KEY) }
-/** Seconds rested so far, saved on the next set like Android. */
-export const restSeconds = () => (rest.value ? Math.round((Date.now() - rest.value.startedAt) / 1000) : null)
+function set(r: Rest | null) {
+  rest.value = r
+  if (r) localStorage.setItem(KEY, JSON.stringify(r)); else localStorage.removeItem(KEY)
+}
+
+/** The workout screen opened: rest state belongs to one open workout at a time. */
+export function openRest(sessionId: string) {
+  if (rest.value?.sessionId !== sessionId) set({ sessionId, startedAt: null, pendingSeconds: null, guide: null, target: null })
+}
+export function closeRest(sessionId: string) { if (rest.value?.sessionId === sessionId) set(null) }
+
+export function startRest(guide: string | null, target: number | null) {
+  const r = rest.value
+  if (!r) return
+  alerted = false
+  unlockAudio()
+  set({ ...r, startedAt: Date.now(), pendingSeconds: null, guide: guide ?? r.guide, target: target ?? r.target })
+}
+
+export function stopRest() {
+  const r = rest.value
+  if (!r?.startedAt) return
+  set({ ...r, pendingSeconds: Math.floor((Date.now() - r.startedAt) / 1000), startedAt: null })
+}
+
+export const toggleRest = (guide: string | null, target: number | null) => (rest.value?.startedAt == null ? startRest(guide, target) : stopRest())
+
+/** Rest to store on the set being logged; a running stopwatch is stopped and its time used. */
+export function takeRest(): number | null {
+  stopRest()
+  const r = rest.value
+  if (!r) return null
+  const s = r.pendingSeconds
+  set({ ...r, pendingSeconds: null })
+  return s
+}
 
 setInterval(() => {
   now.value = Date.now()
   const r = rest.value
-  if (!r || document.hidden) return
+  if (!r?.startedAt || r.target == null || r.target <= 0 || alerted || document.hidden) return
   const s = (now.value - r.startedAt) / 1000
-  // After the app comes back from the background, don't play chimes that are long past.
-  if (r.minSec != null && s >= r.minSec && chimed < 1) { chimed = 1; if (s < r.minSec + 5) alert(); }
-  if (r.maxSec != null && s >= r.maxSec && chimed < 2) { chimed = 2; if (s < r.maxSec + 5) alert() }
+  if (s >= r.target) {
+    alerted = true
+    // After the app comes back from the background, don't play a chime that is long past.
+    if (s < r.target + 5) restDone()
+  }
 }, 250)
 
 let ctx: AudioContext | null = null
-/** iOS only plays Web Audio after a tap, so the first Log set unlocks it. */
+/** iOS only plays Web Audio after a tap, so the first logged set unlocks it. */
 function unlockAudio() {
   if (!restSound.value) return
   ctx ??= new AudioContext()
   if (ctx.state === 'suspended') void ctx.resume()
 }
 export const flash = signal(false)
-function alert() {
+function restDone() {
   flash.value = true
-  setTimeout(() => { flash.value = false }, 1200)
+  setTimeout(() => { flash.value = false }, 1500)
+  haptic()
   if (!restSound.value || !ctx) return
   ;[0, 0.18].forEach((delay, i) => {
     const o = ctx!.createOscillator(), g = ctx!.createGain()

@@ -84,3 +84,6 @@ export async function pastSets(exerciseId: string, loading: string | null, befor
   return sets.filter((s) => s.type !== 'warmup' && (s.loading ?? null) === loading)
     .sort((a, b) => b.date.localeCompare(a.date) || a.setIndex - b.setIndex)
 }
+
+/** Undo of a delete: the same row back. */
+export const restoreSet = (s: SetEntry) => db.SetEntry.put(s)

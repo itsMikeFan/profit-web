@@ -23,6 +23,19 @@ export const Workout = {
     return bodyweightKg == null ? `${bw} × ${reps}` : `${Workout.formatKg(Workout.load(weightKg, bodyweightKg))} (${bw}) × ${reps}`
   },
 
+  /** Working-set volume (kg x reps); warm-ups do not count. */
+  volume: (sets: [string, SetValues][]) => sets.filter(([t]) => t !== 'warmup').reduce((a, [, v]) => a + v.weightKg * v.reps, 0),
+
+  /** Weekly sets per muscle: a set counts 1 for each primary muscle and 0.5 for each secondary one. */
+  setsPerMuscle(rows: [string[], string[]][]): Map<string, number> {
+    const out = new Map<string, number>()
+    for (const [primary, secondary] of rows) {
+      primary.forEach((m) => out.set(m, (out.get(m) ?? 0) + 1))
+      secondary.forEach((m) => out.set(m, (out.get(m) ?? 0) + 0.5))
+    }
+    return out
+  },
+
   /** "80", "82.5", "1.25". */
   formatKg: (kg: number) => String(r2(kg)),
 

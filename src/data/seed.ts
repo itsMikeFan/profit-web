@@ -19,7 +19,7 @@ export interface SeedProgram {
 }
 
 const builtin = (key: string) => `builtin:${key}`
-const fetchJson = async <T>(name: string): Promise<T> => {
+export const fetchJson = async <T>(name: string): Promise<T> => {
   const res = await fetch(`${import.meta.env.BASE_URL}seed/${name}`)
   if (!res.ok) throw new Error(`Can't load ${name}`)
   return res.json()

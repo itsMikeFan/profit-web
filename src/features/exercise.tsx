@@ -1,41 +1,76 @@
+import { useState } from 'preact/hooks'
 import { useRoute } from 'preact-iso'
-import { shortDate } from '../core/dates'
+import { addWeeks, shortDate, type IsoDate } from '../core/dates'
 import { Workout } from '../core/workout'
+import { Body } from '../core/body'
+import { defaultLoading, loadingApplies } from '../core/machine'
 import { db, type SetEntry } from '../data/db'
 import { useLive } from '../ui/live'
 import { LineChart } from '../ui/chart'
+import { gymToday } from '../ui/today'
+import { Chip, Divider, Spinner } from '../ui/m3'
+import { imageUrl } from './train'
+import { LoadingChips } from './session'
 
-const IMAGES = 'https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/'
+/** Port of Android feature/exercise/ExerciseScreen.kt. */
+const METRICS = [['e1rm', 'Est. 1RM'], ['heaviest', 'Heaviest'], ['volume', 'Volume']] as const
+const RANGES = [['4', '4 wk', 4], ['12', '12 wk', 12], ['all', 'All', null]] as const
 
 export function ExerciseScreen() {
   const { params } = useRoute()
   const id = decodeURIComponent(params.id)
-  const e = useLive(() => db.Exercise.get(id), [id])
-  const sets = useLive(() => db.SetEntry.where('[exerciseId+date]').between([id, ''], [id, '￿']).toArray(), [id])
-  if (e === undefined || sets === undefined) return <div class="page" />
-  if (!e) return <div class="page"><p>Exercise not found.</p></div>
-  const work = sets.filter((s) => s.type !== 'warmup')
-  const byLoading = [...new Set(work.map((s) => s.loading ?? ''))]
-  const byDate = new Map<string, SetEntry[]>()
-  ;[...work].sort((a, b) => b.date.localeCompare(a.date) || a.setIndex - b.setIndex).forEach((s) => byDate.set(s.date, [...(byDate.get(s.date) ?? []), s]))
+  const ex = useLive(() => db.Exercise.get(id), [id])
+  // Newest first, like Room's exerciseHistory.
+  const history = useLive(async () => (await db.SetEntry.where('[exerciseId+date]').between([id, ''], [id, '￿']).toArray())
+    .sort((a, b) => b.date.localeCompare(a.date) || a.loggedAt - b.loggedAt), [id])
+  const weighIns = useLive(() => db.BodyWeight.orderBy('date').toArray(), [])
+  const [photo, setPhoto] = useState(0)
+  const [metric, setMetric] = useState<string>('e1rm')
+  const [range, setRange] = useState<string>('12')
+  const [loading, setLoading] = useState<string | null>(null)
+  if (ex === undefined || history === undefined || weighIns === undefined) return <Spinner />
+  if (!ex) return <div class="page"><p class="body-m">Exercise not found.</p></div>
+
+  // Machines: pin and plate kg don't compare, so the chart and history show one loading (the last one used first).
+  const shownLoading = loadingApplies(ex) ? loading ?? history.find((s) => s.loading)?.loading ?? defaultLoading(ex) : null
+  const bodyweights = ex.isBodyweight ? weighIns.map((w) => [w.date, w.kg] as [string, number]) : null
+  const bw = (date: IsoDate) => (bodyweights ? Body.weightOn(bodyweights, date) : null)
+  const load = (s: SetEntry) => Workout.load(s.weightKg, bw(s.date))
+  const working = history.filter((s) => s.type !== 'warmup' && (shownLoading == null || s.loading === shownLoading))
+  const byDate: [IsoDate, SetEntry[]][] = []
+  for (const s of working) { const last = byDate.at(-1); if (last?.[0] === s.date) last[1].push(s); else byDate.push([s.date, [s]]) }
+  const weeks = RANGES.find(([k]) => k === range)![2]
+  const cutoff = weeks != null ? addWeeks(gymToday.value, -weeks) : null
+  const points = byDate.filter(([d]) => cutoff == null || d >= cutoff).reverse().map(([date, sets]) => [date,
+    metric === 'e1rm' ? Math.max(...sets.map((s) => Workout.e1rm(load(s), s.reps)))
+      : metric === 'heaviest' ? Math.max(...sets.map(load))
+        : Workout.volume(sets.map((s) => [s.type, { weightKg: load(s), reps: s.reps }])),
+  ] as [string, number])
+  const rests = working.map((s) => s.restSeconds).filter((r): r is number => r != null).sort((a, b) => a - b)
+
   return <div class="page">
-    <h2>{e.name}</h2>
-    <p class="hint">{[...e.primaryMuscles, ...e.secondaryMuscles.map((m) => `${m} (2nd)`)].join(', ').replace(/_/g, ' ')} · {e.equipment}</p>
-    {e.images.length > 0 && <div class="photos">{e.images.slice(0, 2).map((src) => <img key={src} src={src.startsWith('http') ? src : IMAGES + src} alt="" loading="lazy" />)}</div>}
-    {byLoading.map((l) => {
-      const mine = work.filter((s) => (s.loading ?? '') === l)
-      const best = new Map<string, number>()
-      mine.forEach((s) => best.set(s.date, Math.max(best.get(s.date) ?? 0, Workout.e1rm(s.weightKg, s.reps))))
-      const heaviest = Math.max(...mine.map((s) => s.weightKg))
-      return <div class="card" key={l}>
-        <h3>Est. 1RM{l && ` · ${l === 'pin' ? 'Pin-loaded' : 'Plate-loaded'}`}</h3>
-        <LineChart points={[...best.entries()].sort(([a], [b]) => a.localeCompare(b))} unit="kg" />
-        <p class="hint">Heaviest {Workout.formatKg(heaviest)} kg · best est. 1RM {Workout.formatKg(Math.round(Math.max(...best.values()) * 10) / 10)} kg</p>
+    <h2 class="headline-s">{ex.name}</h2>
+    {/* Phones keep the full-width photo; big screens get it capped and centred. */}
+    {ex.images.length > 0 && <img class="exercise-photo" src={imageUrl(ex.images[photo % ex.images.length])} alt={`${ex.name}, tap to switch photo`}
+      onClick={() => setPhoto(photo + 1)} />}
+    <p class="body-m">Primary: {ex.primaryMuscles.join(', ')} · Secondary: {ex.secondaryMuscles.join(', ') || '—'} · {ex.equipment}</p>
+    {shownLoading && <LoadingChips current={shownLoading} onPick={setLoading} />}
+    {byDate.length > 0 && <>
+      <div class="col gap6">
+        <div class="row gap6">{METRICS.map(([k, label]) => <Chip key={k} selected={metric === k} onClick={() => setMetric(k)}>{label}</Chip>)}</div>
+        <div class="row gap6">{RANGES.map(([k, label]) => <Chip key={k} selected={range === k} onClick={() => setRange(k)}>{label}</Chip>)}</div>
       </div>
-    })}
-    {byDate.size > 0 && <div class="card"><h3>History</h3>
-      {[...byDate.entries()].map(([d, ss]) => <p key={d}><b>{shortDate(d)}</b>: {ss.map((s) => Workout.formatSet(s.weightKg, s.reps, e.isBodyweight, null)).join(', ')}</p>)}
-    </div>}
-    {e.instructions.length > 0 && <div class="card"><h3>How to</h3><ol>{e.instructions.map((t, i) => <li key={i}>{t}</li>)}</ol></div>}
+      <LineChart points={points} format={(v) => `${Workout.formatKg(Math.round(v * 10) / 10)} kg`} />
+      {rests.length > 0 && <p class="body-m">Typical rest: {Workout.formatSeconds(rests[Math.floor(rests.length / 2)])}</p>}
+      <h3 class="title-m">History</h3>
+      {byDate.map(([date, sets]) => <div key={date} class="col gap12">
+        <p class="body-m">{shortDate(date)}: {sets.map((s) => Workout.formatSet(s.weightKg, s.reps, ex.isBodyweight, bw(date))).join(', ')}</p>
+        <Divider />
+      </div>)}
+    </>}
+    {ex.instructions.length > 0 && <>
+      <h3 class="title-m">How to</h3>
+      {ex.instructions.map((t, i) => <p key={i} class="body-m">{t}</p>)}
+    </>}
   </div>
 }
