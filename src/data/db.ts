@@ -34,6 +34,25 @@ export interface SetEntry extends Stamped {
 }
 export interface DailyTarget extends Stamped { effectiveFrom: IsoDate; kcal: number; protein: number; carbs: number; fat: number; dayType: string }
 export interface BodyWeight extends Stamped { date: IsoDate; kg: number }
+export interface Food extends Stamped {
+  name: string; brand: string | null; kcal100: number; protein100: number; carbs100: number; fat100: number
+  fibre100: number | null; sugar100: number | null; satFat100: number | null; salt100: number | null; densityGPerMl: number | null
+  barcode: string | null; source: string; isFavourite: boolean
+}
+export interface FoodUnit extends Stamped { foodId: string; label: string; grams: number }
+export interface Recipe extends Stamped {
+  name: string; servings: number; cookedWeightG: number | null; cuisine: string | null; steps: string[]; flavourTips: string[]
+  prepMinutes: number | null; photoUri: string | null; notes: string | null; source: string; isFavourite: boolean
+}
+export interface RecipeIngredient extends Stamped { recipeId: string; foodId: string | null; subRecipeId: string | null; grams: number; position: number }
+export interface Meal extends Stamped { name: string; slotHint: string | null }
+/** Exactly one of foodId / recipeId. unit is "g", "serving" or a FoodUnit label. */
+export interface MealItem extends Stamped { mealId: string; foodId: string | null; recipeId: string | null; amount: number; unit: string; position: number }
+/** What was eaten. Macros are a snapshot at log time, so editing a food later does not change past days. */
+export interface FoodLogEntry extends Stamped {
+  date: IsoDate; slot: string; foodId: string | null; recipeId: string | null; label: string; grams: number | null; servings: number | null
+  kcal: number; protein: number; carbs: number; fat: number; loggedAt: number
+}
 /** Tables the web app does not edit yet (food, photos, reminders) still round-trip through backups. */
 export type Row = { id: string } & Record<string, unknown>
 
@@ -47,13 +66,13 @@ export class ProFitDb extends Dexie {
   SessionExercise!: Table<SessionExercise, string>
   SetEntry!: Table<SetEntry, string>
   ExercisePhoto!: Table<Row, string>
-  Food!: Table<Row, string>
-  FoodUnit!: Table<Row, string>
-  Recipe!: Table<Row, string>
-  RecipeIngredient!: Table<Row, string>
-  Meal!: Table<Row, string>
-  MealItem!: Table<Row, string>
-  FoodLogEntry!: Table<Row, string>
+  Food!: Table<Food, string>
+  FoodUnit!: Table<FoodUnit, string>
+  Recipe!: Table<Recipe, string>
+  RecipeIngredient!: Table<RecipeIngredient, string>
+  Meal!: Table<Meal, string>
+  MealItem!: Table<MealItem, string>
+  FoodLogEntry!: Table<FoodLogEntry, string>
   DailyTarget!: Table<DailyTarget, string>
   BodyWeight!: Table<BodyWeight, string>
   BodyMeasure!: Table<Row, string>
