@@ -1,0 +1,1576 @@
+{
+ "foods": [
+  {
+   "key": "food_oats_rolled_dry",
+   "name": "Oats, rolled (dry)",
+   "kcal": 379,
+   "protein": 13.2,
+   "carbs": 67.7,
+   "fat": 6.5,
+   "units": [
+    {
+     "label": "1 cup",
+     "grams": 80
+    }
+   ]
+  },
+  {
+   "key": "food_chicken_breast_raw",
+   "name": "Chicken breast, raw",
+   "kcal": 120,
+   "protein": 22.5,
+   "carbs": 0,
+   "fat": 2.6,
+   "units": []
+  },
+  {
+   "key": "food_chicken_breast_cooked",
+   "name": "Chicken breast, cooked",
+   "kcal": 165,
+   "protein": 31,
+   "carbs": 0,
+   "fat": 3.6,
+   "units": []
+  },
+  {
+   "key": "food_chicken_thigh_skinless_raw",
+   "name": "Chicken thigh, skinless, raw",
+   "kcal": 121,
+   "protein": 19.7,
+   "carbs": 0,
+   "fat": 4.1,
+   "units": []
+  },
+  {
+   "key": "food_beef_mince_5_fat_raw",
+   "name": "Beef mince 5% fat, raw",
+   "kcal": 137,
+   "protein": 21.4,
+   "carbs": 0,
+   "fat": 5,
+   "units": []
+  },
+  {
+   "key": "food_beef_mince_10_fat_raw",
+   "name": "Beef mince 10% fat, raw",
+   "kcal": 176,
+   "protein": 20,
+   "carbs": 0,
+   "fat": 10,
+   "units": []
+  },
+  {
+   "key": "food_turkey_mince_7_fat_raw",
+   "name": "Turkey mince 7% fat, raw",
+   "kcal": 150,
+   "protein": 18.7,
+   "carbs": 0,
+   "fat": 8.3,
+   "units": []
+  },
+  {
+   "key": "food_salmon_raw",
+   "name": "Salmon, raw",
+   "kcal": 208,
+   "protein": 20.4,
+   "carbs": 0,
+   "fat": 13.4,
+   "units": [
+    {
+     "label": "1 fillet",
+     "grams": 125
+    }
+   ]
+  },
+  {
+   "key": "food_tuna_canned_in_water_drained",
+   "name": "Tuna, canned in water, drained",
+   "kcal": 116,
+   "protein": 25.5,
+   "carbs": 0,
+   "fat": 0.8,
+   "units": [
+    {
+     "label": "1 can drained",
+     "grams": 112
+    }
+   ]
+  },
+  {
+   "key": "food_cod_raw",
+   "name": "Cod, raw",
+   "kcal": 82,
+   "protein": 17.8,
+   "carbs": 0,
+   "fat": 0.7,
+   "units": []
+  },
+  {
+   "key": "food_prawns_raw",
+   "name": "Prawns, raw",
+   "kcal": 85,
+   "protein": 20,
+   "carbs": 0.2,
+   "fat": 0.5,
+   "units": []
+  },
+  {
+   "key": "food_eggs_whole",
+   "name": "Eggs, whole",
+   "kcal": 143,
+   "protein": 12.6,
+   "carbs": 0.7,
+   "fat": 9.5,
+   "units": [
+    {
+     "label": "1 egg",
+     "grams": 50
+    }
+   ]
+  },
+  {
+   "key": "food_egg_white",
+   "name": "Egg white",
+   "kcal": 52,
+   "protein": 10.9,
+   "carbs": 0.7,
+   "fat": 0.2,
+   "units": [
+    {
+     "label": "1 egg white",
+     "grams": 33
+    }
+   ]
+  },
+  {
+   "key": "food_whole_milk",
+   "name": "Whole milk",
+   "kcal": 61,
+   "protein": 3.2,
+   "carbs": 4.8,
+   "fat": 3.3,
+   "units": [
+    {
+     "label": "1 ml",
+     "grams": 1.03
+    },
+    {
+     "label": "1 glass (250 ml)",
+     "grams": 258
+    }
+   ]
+  },
+  {
+   "key": "food_semi_skimmed_milk",
+   "name": "Semi-skimmed milk",
+   "kcal": 47,
+   "protein": 3.4,
+   "carbs": 4.8,
+   "fat": 1.5,
+   "units": [
+    {
+     "label": "1 ml",
+     "grams": 1.03
+    },
+    {
+     "label": "1 glass (250 ml)",
+     "grams": 258
+    }
+   ]
+  },
+  {
+   "key": "food_greek_yogurt_0",
+   "name": "Greek yogurt 0%",
+   "kcal": 59,
+   "protein": 10.2,
+   "carbs": 3.6,
+   "fat": 0.4,
+   "units": []
+  },
+  {
+   "key": "food_greek_yogurt_2",
+   "name": "Greek yogurt 2%",
+   "kcal": 73,
+   "protein": 9.9,
+   "carbs": 3.9,
+   "fat": 2,
+   "units": []
+  },
+  {
+   "key": "food_skyr_plain",
+   "name": "Skyr, plain",
+   "kcal": 63,
+   "protein": 11,
+   "carbs": 4,
+   "fat": 0.2,
+   "units": []
+  },
+  {
+   "key": "food_cottage_cheese",
+   "name": "Cottage cheese",
+   "kcal": 98,
+   "protein": 11.1,
+   "carbs": 3.4,
+   "fat": 4.3,
+   "units": []
+  },
+  {
+   "key": "food_cheddar",
+   "name": "Cheddar",
+   "kcal": 403,
+   "protein": 24.9,
+   "carbs": 1.3,
+   "fat": 33.1,
+   "units": [
+    {
+     "label": "1 slice",
+     "grams": 20
+    }
+   ]
+  },
+  {
+   "key": "food_parmesan",
+   "name": "Parmesan",
+   "kcal": 392,
+   "protein": 35.8,
+   "carbs": 3.2,
+   "fat": 25.8,
+   "units": [
+    {
+     "label": "1 tbsp grated",
+     "grams": 5
+    }
+   ]
+  },
+  {
+   "key": "food_mozzarella",
+   "name": "Mozzarella",
+   "kcal": 300,
+   "protein": 22.2,
+   "carbs": 2.2,
+   "fat": 22.4,
+   "units": [
+    {
+     "label": "1 ball",
+     "grams": 125
+    }
+   ]
+  },
+  {
+   "key": "food_feta",
+   "name": "Feta",
+   "kcal": 264,
+   "protein": 14.2,
+   "carbs": 4.1,
+   "fat": 21.3,
+   "units": []
+  },
+  {
+   "key": "food_butter",
+   "name": "Butter",
+   "kcal": 717,
+   "protein": 0.9,
+   "carbs": 0.1,
+   "fat": 81.1,
+   "units": [
+    {
+     "label": "1 tsp",
+     "grams": 5
+    }
+   ]
+  },
+  {
+   "key": "food_olive_oil",
+   "name": "Olive oil",
+   "kcal": 884,
+   "protein": 0,
+   "carbs": 0,
+   "fat": 100,
+   "units": [
+    {
+     "label": "1 tbsp",
+     "grams": 13.5
+    },
+    {
+     "label": "1 tsp",
+     "grams": 4.5
+    }
+   ]
+  },
+  {
+   "key": "food_peanut_butter",
+   "name": "Peanut butter",
+   "kcal": 588,
+   "protein": 25.1,
+   "carbs": 20,
+   "fat": 50.4,
+   "units": [
+    {
+     "label": "1 tbsp",
+     "grams": 16
+    }
+   ]
+  },
+  {
+   "key": "food_almonds",
+   "name": "Almonds",
+   "kcal": 579,
+   "protein": 21.2,
+   "carbs": 21.6,
+   "fat": 49.9,
+   "units": [
+    {
+     "label": "1 handful",
+     "grams": 28
+    }
+   ]
+  },
+  {
+   "key": "food_walnuts",
+   "name": "Walnuts",
+   "kcal": 654,
+   "protein": 15.2,
+   "carbs": 13.7,
+   "fat": 65.2,
+   "units": [
+    {
+     "label": "1 handful",
+     "grams": 28
+    }
+   ]
+  },
+  {
+   "key": "food_honey",
+   "name": "Honey",
+   "kcal": 304,
+   "protein": 0.3,
+   "carbs": 82.4,
+   "fat": 0,
+   "units": [
+    {
+     "label": "1 tsp",
+     "grams": 7
+    },
+    {
+     "label": "1 tbsp",
+     "grams": 21
+    }
+   ]
+  },
+  {
+   "key": "food_banana",
+   "name": "Banana",
+   "kcal": 89,
+   "protein": 1.1,
+   "carbs": 22.8,
+   "fat": 0.3,
+   "units": [
+    {
+     "label": "1 medium",
+     "grams": 118
+    }
+   ]
+  },
+  {
+   "key": "food_apple",
+   "name": "Apple",
+   "kcal": 52,
+   "protein": 0.3,
+   "carbs": 13.8,
+   "fat": 0.2,
+   "units": [
+    {
+     "label": "1 medium",
+     "grams": 182
+    }
+   ]
+  },
+  {
+   "key": "food_orange",
+   "name": "Orange",
+   "kcal": 47,
+   "protein": 0.9,
+   "carbs": 11.8,
+   "fat": 0.1,
+   "units": [
+    {
+     "label": "1 medium",
+     "grams": 131
+    }
+   ]
+  },
+  {
+   "key": "food_blueberries",
+   "name": "Blueberries",
+   "kcal": 57,
+   "protein": 0.7,
+   "carbs": 14.5,
+   "fat": 0.3,
+   "units": [
+    {
+     "label": "1 cup",
+     "grams": 148
+    }
+   ]
+  },
+  {
+   "key": "food_strawberries",
+   "name": "Strawberries",
+   "kcal": 32,
+   "protein": 0.7,
+   "carbs": 7.7,
+   "fat": 0.3,
+   "units": []
+  },
+  {
+   "key": "food_raisins",
+   "name": "Raisins",
+   "kcal": 299,
+   "protein": 3.1,
+   "carbs": 79.2,
+   "fat": 0.5,
+   "units": []
+  },
+  {
+   "key": "food_dates_medjool",
+   "name": "Dates, medjool",
+   "kcal": 277,
+   "protein": 1.8,
+   "carbs": 75,
+   "fat": 0.2,
+   "units": [
+    {
+     "label": "1 date",
+     "grams": 24
+    }
+   ]
+  },
+  {
+   "key": "food_white_rice_dry",
+   "name": "White rice, dry",
+   "kcal": 365,
+   "protein": 7.1,
+   "carbs": 80,
+   "fat": 0.7,
+   "units": []
+  },
+  {
+   "key": "food_white_rice_cooked",
+   "name": "White rice, cooked",
+   "kcal": 130,
+   "protein": 2.7,
+   "carbs": 28.2,
+   "fat": 0.3,
+   "units": []
+  },
+  {
+   "key": "food_brown_rice_cooked",
+   "name": "Brown rice, cooked",
+   "kcal": 112,
+   "protein": 2.3,
+   "carbs": 23.5,
+   "fat": 0.8,
+   "units": []
+  },
+  {
+   "key": "food_pasta_dry",
+   "name": "Pasta, dry",
+   "kcal": 371,
+   "protein": 13,
+   "carbs": 74.7,
+   "fat": 1.5,
+   "units": []
+  },
+  {
+   "key": "food_pasta_cooked",
+   "name": "Pasta, cooked",
+   "kcal": 158,
+   "protein": 5.8,
+   "carbs": 30.9,
+   "fat": 0.9,
+   "units": []
+  },
+  {
+   "key": "food_potatoes_raw",
+   "name": "Potatoes, raw",
+   "kcal": 77,
+   "protein": 2,
+   "carbs": 17.5,
+   "fat": 0.1,
+   "units": []
+  },
+  {
+   "key": "food_sweet_potato_raw",
+   "name": "Sweet potato, raw",
+   "kcal": 86,
+   "protein": 1.6,
+   "carbs": 20.1,
+   "fat": 0.1,
+   "units": []
+  },
+  {
+   "key": "food_bagel_plain",
+   "name": "Bagel, plain",
+   "kcal": 250,
+   "protein": 10.1,
+   "carbs": 48.9,
+   "fat": 1.5,
+   "units": [
+    {
+     "label": "1 bagel",
+     "grams": 95
+    }
+   ]
+  },
+  {
+   "key": "food_white_bread",
+   "name": "White bread",
+   "kcal": 266,
+   "protein": 7.6,
+   "carbs": 49.4,
+   "fat": 3.3,
+   "units": [
+    {
+     "label": "1 slice",
+     "grams": 36
+    }
+   ]
+  },
+  {
+   "key": "food_wholemeal_bread",
+   "name": "Wholemeal bread",
+   "kcal": 247,
+   "protein": 13,
+   "carbs": 41.3,
+   "fat": 3.4,
+   "units": [
+    {
+     "label": "1 slice",
+     "grams": 36
+    }
+   ]
+  },
+  {
+   "key": "food_flour_tortilla",
+   "name": "Flour tortilla",
+   "kcal": 304,
+   "protein": 8.2,
+   "carbs": 50.4,
+   "fat": 7.6,
+   "units": [
+    {
+     "label": "1 wrap",
+     "grams": 62
+    }
+   ]
+  },
+  {
+   "key": "food_granola",
+   "name": "Granola",
+   "kcal": 471,
+   "protein": 10,
+   "carbs": 64,
+   "fat": 20,
+   "units": []
+  },
+  {
+   "key": "food_cornflakes",
+   "name": "Cornflakes",
+   "kcal": 357,
+   "protein": 7.5,
+   "carbs": 84,
+   "fat": 0.4,
+   "units": []
+  },
+  {
+   "key": "food_black_beans_cooked",
+   "name": "Black beans, cooked",
+   "kcal": 132,
+   "protein": 8.9,
+   "carbs": 23.7,
+   "fat": 0.5,
+   "units": []
+  },
+  {
+   "key": "food_chickpeas_cooked",
+   "name": "Chickpeas, cooked",
+   "kcal": 164,
+   "protein": 8.9,
+   "carbs": 27.4,
+   "fat": 2.6,
+   "units": []
+  },
+  {
+   "key": "food_lentils_cooked",
+   "name": "Lentils, cooked",
+   "kcal": 116,
+   "protein": 9,
+   "carbs": 20.1,
+   "fat": 0.4,
+   "units": []
+  },
+  {
+   "key": "food_broccoli",
+   "name": "Broccoli",
+   "kcal": 34,
+   "protein": 2.8,
+   "carbs": 6.6,
+   "fat": 0.4,
+   "units": []
+  },
+  {
+   "key": "food_spinach",
+   "name": "Spinach",
+   "kcal": 23,
+   "protein": 2.9,
+   "carbs": 3.6,
+   "fat": 0.4,
+   "units": []
+  },
+  {
+   "key": "food_tomato",
+   "name": "Tomato",
+   "kcal": 18,
+   "protein": 0.9,
+   "carbs": 3.9,
+   "fat": 0.2,
+   "units": [
+    {
+     "label": "1 medium",
+     "grams": 123
+    }
+   ]
+  },
+  {
+   "key": "food_onion",
+   "name": "Onion",
+   "kcal": 40,
+   "protein": 1.1,
+   "carbs": 9.3,
+   "fat": 0.1,
+   "units": [
+    {
+     "label": "1 medium",
+     "grams": 110
+    }
+   ]
+  },
+  {
+   "key": "food_red_pepper",
+   "name": "Red pepper",
+   "kcal": 31,
+   "protein": 1,
+   "carbs": 6,
+   "fat": 0.3,
+   "units": [
+    {
+     "label": "1 pepper",
+     "grams": 119
+    }
+   ]
+  },
+  {
+   "key": "food_cucumber",
+   "name": "Cucumber",
+   "kcal": 15,
+   "protein": 0.7,
+   "carbs": 3.6,
+   "fat": 0.1,
+   "units": []
+  },
+  {
+   "key": "food_carrot",
+   "name": "Carrot",
+   "kcal": 41,
+   "protein": 0.9,
+   "carbs": 9.6,
+   "fat": 0.2,
+   "units": [
+    {
+     "label": "1 medium",
+     "grams": 61
+    }
+   ]
+  },
+  {
+   "key": "food_lettuce",
+   "name": "Lettuce",
+   "kcal": 15,
+   "protein": 1.4,
+   "carbs": 2.9,
+   "fat": 0.2,
+   "units": []
+  },
+  {
+   "key": "food_avocado",
+   "name": "Avocado",
+   "kcal": 160,
+   "protein": 2,
+   "carbs": 8.5,
+   "fat": 14.7,
+   "units": [
+    {
+     "label": "1 avocado (flesh)",
+     "grams": 150
+    }
+   ]
+  },
+  {
+   "key": "food_mushrooms",
+   "name": "Mushrooms",
+   "kcal": 22,
+   "protein": 3.1,
+   "carbs": 3.3,
+   "fat": 0.3,
+   "units": []
+  },
+  {
+   "key": "food_green_peas_frozen",
+   "name": "Green peas, frozen",
+   "kcal": 81,
+   "protein": 5.4,
+   "carbs": 14.5,
+   "fat": 0.4,
+   "units": []
+  },
+  {
+   "key": "food_sweetcorn",
+   "name": "Sweetcorn",
+   "kcal": 86,
+   "protein": 3.3,
+   "carbs": 18.7,
+   "fat": 1.4,
+   "units": []
+  },
+  {
+   "key": "food_garlic",
+   "name": "Garlic",
+   "kcal": 149,
+   "protein": 6.4,
+   "carbs": 33.1,
+   "fat": 0.5,
+   "units": [
+    {
+     "label": "1 clove",
+     "grams": 3
+    }
+   ]
+  },
+  {
+   "key": "food_whey_protein_powder",
+   "name": "Whey protein powder",
+   "kcal": 400,
+   "protein": 80,
+   "carbs": 8,
+   "fat": 6,
+   "units": [
+    {
+     "label": "1 scoop",
+     "grams": 30
+    }
+   ]
+  },
+  {
+   "key": "food_dark_chocolate_70",
+   "name": "Dark chocolate 70%",
+   "kcal": 598,
+   "protein": 7.8,
+   "carbs": 45.9,
+   "fat": 42.6,
+   "units": [
+    {
+     "label": "1 square",
+     "grams": 10
+    }
+   ]
+  },
+  {
+   "key": "food_sugar",
+   "name": "Sugar",
+   "kcal": 387,
+   "protein": 0,
+   "carbs": 100,
+   "fat": 0,
+   "units": [
+    {
+     "label": "1 tsp",
+     "grams": 4
+    }
+   ]
+  },
+  {
+   "key": "food_cinnamon",
+   "name": "Cinnamon",
+   "kcal": 247,
+   "protein": 4,
+   "carbs": 80.6,
+   "fat": 1.2,
+   "units": [
+    {
+     "label": "1 tsp",
+     "grams": 2.6
+    }
+   ]
+  },
+  {
+   "key": "food_soy_sauce",
+   "name": "Soy sauce",
+   "kcal": 53,
+   "protein": 8.1,
+   "carbs": 4.9,
+   "fat": 0.6,
+   "units": [
+    {
+     "label": "1 tbsp",
+     "grams": 16
+    }
+   ]
+  },
+  {
+   "key": "food_hot_sauce",
+   "name": "Hot sauce",
+   "kcal": 11,
+   "protein": 0.5,
+   "carbs": 1.8,
+   "fat": 0.4,
+   "units": [
+    {
+     "label": "1 tsp",
+     "grams": 5
+    }
+   ]
+  },
+  {
+   "key": "food_salsa",
+   "name": "Salsa",
+   "kcal": 36,
+   "protein": 1.5,
+   "carbs": 6.6,
+   "fat": 0.2,
+   "units": [
+    {
+     "label": "1 tbsp",
+     "grams": 16
+    }
+   ]
+  },
+  {
+   "key": "food_gochujang",
+   "name": "Gochujang",
+   "kcal": 200,
+   "protein": 4,
+   "carbs": 42,
+   "fat": 1.5,
+   "units": [
+    {
+     "label": "1 tbsp",
+     "grams": 20
+    }
+   ]
+  },
+  {
+   "key": "food_tzatziki",
+   "name": "Tzatziki",
+   "kcal": 95,
+   "protein": 4,
+   "carbs": 4,
+   "fat": 7,
+   "units": [
+    {
+     "label": "1 tbsp",
+     "grams": 15
+    }
+   ]
+  },
+  {
+   "key": "food_mayonnaise",
+   "name": "Mayonnaise",
+   "kcal": 680,
+   "protein": 1,
+   "carbs": 0.6,
+   "fat": 75,
+   "units": [
+    {
+     "label": "1 tbsp",
+     "grams": 14
+    }
+   ]
+  },
+  {
+   "key": "food_bbq_sauce",
+   "name": "BBQ sauce",
+   "kcal": 172,
+   "protein": 0.8,
+   "carbs": 40.8,
+   "fat": 0.6,
+   "units": [
+    {
+     "label": "1 tbsp",
+     "grams": 17
+    }
+   ]
+  },
+  {
+   "key": "food_ketchup",
+   "name": "Ketchup",
+   "kcal": 101,
+   "protein": 1,
+   "carbs": 27.4,
+   "fat": 0.1,
+   "units": [
+    {
+     "label": "1 tbsp",
+     "grams": 17
+    }
+   ]
+  },
+  {
+   "key": "food_hummus",
+   "name": "Hummus",
+   "kcal": 166,
+   "protein": 7.9,
+   "carbs": 14.3,
+   "fat": 9.6,
+   "units": [
+    {
+     "label": "1 tbsp",
+     "grams": 15
+    }
+   ]
+  },
+  {
+   "key": "food_orange_juice",
+   "name": "Orange juice",
+   "kcal": 45,
+   "protein": 0.7,
+   "carbs": 10.4,
+   "fat": 0.2,
+   "units": [
+    {
+     "label": "1 glass (250 ml)",
+     "grams": 260
+    }
+   ]
+  },
+  {
+   "key": "food_cola",
+   "name": "Cola",
+   "kcal": 42,
+   "protein": 0,
+   "carbs": 10.6,
+   "fat": 0,
+   "units": [
+    {
+     "label": "1 can (330 ml)",
+     "grams": 340
+    }
+   ]
+  },
+  {
+   "key": "food_beer",
+   "name": "Beer",
+   "kcal": 43,
+   "protein": 0.5,
+   "carbs": 3.6,
+   "fat": 0,
+   "units": [
+    {
+     "label": "1 bottle (500 ml)",
+     "grams": 505
+    }
+   ]
+  },
+  {
+   "key": "food_passata",
+   "name": "Passata",
+   "kcal": 29,
+   "protein": 1.3,
+   "carbs": 5,
+   "fat": 0.2,
+   "units": []
+  },
+  {
+   "key": "food_mixed_berries",
+   "name": "Mixed berries",
+   "kcal": 45,
+   "protein": 1,
+   "carbs": 10,
+   "fat": 0.3,
+   "units": []
+  },
+  {
+   "key": "food_pita_bread",
+   "name": "Pita bread",
+   "kcal": 275,
+   "protein": 9.1,
+   "carbs": 55.7,
+   "fat": 1.2,
+   "units": [
+    {
+     "label": "1 pita",
+     "grams": 60
+    }
+   ]
+  },
+  {
+   "key": "food_burger_bun",
+   "name": "Burger bun",
+   "kcal": 279,
+   "protein": 9.5,
+   "carbs": 49.5,
+   "fat": 4.3,
+   "units": [
+    {
+     "label": "1 bun",
+     "grams": 52
+    }
+   ]
+  },
+  {
+   "key": "food_peri_peri_sauce",
+   "name": "Peri-peri sauce",
+   "kcal": 110,
+   "protein": 1,
+   "carbs": 12,
+   "fat": 6,
+   "units": [
+    {
+     "label": "1 tbsp",
+     "grams": 15
+    }
+   ]
+  },
+  {
+   "key": "food_mustard",
+   "name": "Mustard",
+   "kcal": 66,
+   "protein": 4,
+   "carbs": 5.8,
+   "fat": 3.3,
+   "units": [
+    {
+     "label": "1 tsp",
+     "grams": 5
+    }
+   ]
+  },
+  {
+   "key": "food_lemon_juice",
+   "name": "Lemon juice",
+   "kcal": 22,
+   "protein": 0.4,
+   "carbs": 6.9,
+   "fat": 0.2,
+   "units": [
+    {
+     "label": "juice of 1/2 lemon",
+     "grams": 20
+    }
+   ]
+  }
+ ],
+ "target": {
+  "kcal": 3100,
+  "protein": 145,
+  "carbs": 440,
+  "fat": 85
+ },
+ "recipes": [
+  {
+   "key": "recipe_cinnamon_banana_oats_chilli_scrambled_eggs",
+   "name": "Cinnamon banana oats + chilli scrambled eggs",
+   "cuisine": "Breakfast",
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "food_oats_rolled_dry",
+     "grams": 100
+    },
+    {
+     "food": "food_whole_milk",
+     "grams": 309
+    },
+    {
+     "food": "food_banana",
+     "grams": 118
+    },
+    {
+     "food": "food_eggs_whole",
+     "grams": 100
+    },
+    {
+     "food": "food_cinnamon",
+     "grams": 2.6
+    },
+    {
+     "food": "food_hot_sauce",
+     "grams": 5
+    }
+   ],
+   "steps": [
+    "Cook the oats with the milk, 1 tsp cinnamon, a drop of vanilla and a pinch of salt.",
+    "Top with sliced banana.",
+    "Scramble the eggs with chilli flakes, chives and black pepper; finish with a dash of hot sauce."
+   ],
+   "tips": [
+    "Pinch of salt in the oats",
+    "Chilli flakes, chives and hot sauce on the eggs"
+   ]
+  },
+  {
+   "key": "recipe_chicken_shawarma_rice_bowl",
+   "name": "Chicken shawarma rice bowl",
+   "cuisine": "Middle Eastern",
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "food_chicken_breast_cooked",
+     "grams": 100
+    },
+    {
+     "food": "food_white_rice_cooked",
+     "grams": 350
+    },
+    {
+     "food": "food_cucumber",
+     "grams": 80
+    },
+    {
+     "food": "food_tomato",
+     "grams": 80
+    },
+    {
+     "food": "food_onion",
+     "grams": 30
+    },
+    {
+     "food": "food_olive_oil",
+     "grams": 10
+    },
+    {
+     "food": "food_greek_yogurt_0",
+     "grams": 80
+    },
+    {
+     "food": "food_garlic",
+     "grams": 3
+    },
+    {
+     "food": "food_lemon_juice",
+     "grams": 20
+    }
+   ],
+   "steps": [
+    "Marinate the chicken 30 min to overnight in 30 g Greek yogurt, 1 grated garlic clove, juice of half a lemon, 1 tsp cumin, 1 tsp smoked paprika, 1/2 tsp turmeric, a pinch of cinnamon and salt.",
+    "Sear in a very hot pan.",
+    "Garlic sauce: 50 g Greek yogurt, grated garlic, lemon, mint, salt.",
+    "Dress the cucumber, tomato and red onion with the olive oil and lemon; serve over the rice."
+   ],
+   "tips": [
+    "Very hot pan for a crust",
+    "Lemon at the end"
+   ]
+  },
+  {
+   "key": "recipe_pre_training_bagel",
+   "name": "Pre-training bagel",
+   "cuisine": "Snack",
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "food_bagel_plain",
+     "grams": 95
+    },
+    {
+     "food": "food_peanut_butter",
+     "grams": 20
+    },
+    {
+     "food": "food_honey",
+     "grams": 20
+    }
+   ],
+   "steps": [
+    "Toast the bagel, spread the peanut butter and drizzle the honey."
+   ],
+   "tips": [
+    "A pinch of sea salt on the peanut butter and honey"
+   ]
+  },
+  {
+   "key": "recipe_spicy_smoky_beef_ragu",
+   "name": "Spicy smoky beef ragu",
+   "cuisine": "Italian",
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "food_pasta_dry",
+     "grams": 100
+    },
+    {
+     "food": "food_beef_mince_5_fat_raw",
+     "grams": 120
+    },
+    {
+     "food": "food_passata",
+     "grams": 150
+    },
+    {
+     "food": "food_onion",
+     "grams": 50
+    },
+    {
+     "food": "food_garlic",
+     "grams": 6
+    },
+    {
+     "food": "food_parmesan",
+     "grams": 15
+    }
+   ],
+   "steps": [
+    "Brown the beef hard: leave it 3 minutes without stirring so it crusts.",
+    "Add onion, garlic, 1 tsp smoked paprika, 1 tsp oregano and chilli flakes; then the passata and simmer 10 minutes.",
+    "Cook the pasta.",
+    "Finish with a splash of balsamic or Worcestershire sauce, salt, fresh basil and the parmesan."
+   ],
+   "tips": [
+    "Splash of balsamic or Worcestershire at the end"
+   ]
+  },
+  {
+   "key": "recipe_berry_granola_bowl",
+   "name": "Berry granola bowl",
+   "cuisine": "Snack",
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "food_granola",
+     "grams": 50
+    },
+    {
+     "food": "food_whole_milk",
+     "grams": 206
+    },
+    {
+     "food": "food_mixed_berries",
+     "grams": 100
+    }
+   ],
+   "steps": [
+    "Pour the milk over the granola and top with the berries."
+   ],
+   "tips": [
+    "Add cinnamon",
+    "Frozen berries thawed in the microwave make a quick sauce"
+   ]
+  },
+  {
+   "key": "recipe_peri_peri_chicken",
+   "name": "Peri-peri chicken",
+   "cuisine": "Portuguese",
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "food_chicken_breast_raw",
+     "grams": 150
+    },
+    {
+     "food": "food_white_rice_cooked",
+     "grams": 350
+    },
+    {
+     "food": "food_olive_oil",
+     "grams": 4.5
+    },
+    {
+     "food": "food_peri_peri_sauce",
+     "grams": 15
+    }
+   ],
+   "steps": [
+    "Rub the chicken with paprika, garlic, chilli, oregano, lemon and 1 tsp oil.",
+    "Grill or pan-sear until 74°C inside; rest 5 minutes.",
+    "Serve with rice (or oven potato wedges) and peri-peri sauce."
+   ],
+   "tips": [
+    "Salt properly: about 1.5 g per 150 g raw meat"
+   ]
+  },
+  {
+   "key": "recipe_honey_soy_garlic_chicken",
+   "name": "Honey-soy-garlic chicken",
+   "cuisine": "Asian",
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "food_chicken_breast_raw",
+     "grams": 150
+    },
+    {
+     "food": "food_white_rice_cooked",
+     "grams": 350
+    },
+    {
+     "food": "food_broccoli",
+     "grams": 100
+    },
+    {
+     "food": "food_soy_sauce",
+     "grams": 16
+    },
+    {
+     "food": "food_honey",
+     "grams": 7
+    },
+    {
+     "food": "food_garlic",
+     "grams": 3
+    }
+   ],
+   "steps": [
+    "Marinate the chicken in 1 tbsp soy sauce, 1 tsp honey, garlic and ginger.",
+    "Sear in a hot pan; steam the broccoli.",
+    "Serve on jasmine rice with sesame seeds, spring onion and sriracha."
+   ],
+   "tips": [
+    "Sriracha and spring onion on top"
+   ]
+  },
+  {
+   "key": "recipe_chicken_tikka",
+   "name": "Chicken tikka",
+   "cuisine": "Indian",
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "food_chicken_breast_raw",
+     "grams": 150
+    },
+    {
+     "food": "food_white_rice_cooked",
+     "grams": 350
+    },
+    {
+     "food": "food_greek_yogurt_0",
+     "grams": 80
+    },
+    {
+     "food": "food_cucumber",
+     "grams": 50
+    },
+    {
+     "food": "food_lemon_juice",
+     "grams": 10
+    },
+    {
+     "food": "food_garlic",
+     "grams": 3
+    }
+   ],
+   "steps": [
+    "Marinate the chicken in 30 g Greek yogurt, garam masala, cumin, chilli, garlic, ginger and lemon.",
+    "Grill or roast until charred at the edges.",
+    "Raita: 50 g yogurt, grated cucumber, mint, salt. Serve with basmati rice."
+   ],
+   "tips": [
+    "Char the edges for flavour"
+   ]
+  },
+  {
+   "key": "recipe_beef_burrito_bowl",
+   "name": "Beef burrito bowl",
+   "cuisine": "Mexican",
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "food_beef_mince_5_fat_raw",
+     "grams": 130
+    },
+    {
+     "food": "food_white_rice_cooked",
+     "grams": 350
+    },
+    {
+     "food": "food_black_beans_cooked",
+     "grams": 80
+    },
+    {
+     "food": "food_salsa",
+     "grams": 32
+    },
+    {
+     "food": "food_cheddar",
+     "grams": 15
+    },
+    {
+     "food": "food_hot_sauce",
+     "grams": 5
+    }
+   ],
+   "steps": [
+    "Brown the beef with chilli powder, cumin, smoked paprika and garlic.",
+    "Squeeze lime over at the end.",
+    "Build the bowl: rice, beans, beef, salsa, hot sauce and cheese."
+   ],
+   "tips": [
+    "Lime at the end"
+   ]
+  },
+  {
+   "key": "recipe_korean_gochujang_beef",
+   "name": "Korean gochujang beef",
+   "cuisine": "Korean",
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "food_beef_mince_5_fat_raw",
+     "grams": 130
+    },
+    {
+     "food": "food_white_rice_cooked",
+     "grams": 350
+    },
+    {
+     "food": "food_gochujang",
+     "grams": 20
+    },
+    {
+     "food": "food_soy_sauce",
+     "grams": 8
+    },
+    {
+     "food": "food_garlic",
+     "grams": 3
+    },
+    {
+     "food": "food_cucumber",
+     "grams": 60
+    }
+   ],
+   "steps": [
+    "Brown the beef; add 1 tbsp gochujang, soy sauce, garlic, ginger and a few drops of sesame oil.",
+    "Serve on rice with cucumber, kimchi and spring onion."
+   ],
+   "tips": [
+    "Kimchi on the side"
+   ]
+  },
+  {
+   "key": "recipe_greek_chicken_souvlaki",
+   "name": "Greek chicken souvlaki",
+   "cuisine": "Greek",
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "food_chicken_breast_raw",
+     "grams": 150
+    },
+    {
+     "food": "food_pita_bread",
+     "grams": 60
+    },
+    {
+     "food": "food_potatoes_raw",
+     "grams": 200
+    },
+    {
+     "food": "food_olive_oil",
+     "grams": 4.5
+    },
+    {
+     "food": "food_tzatziki",
+     "grams": 50
+    },
+    {
+     "food": "food_tomato",
+     "grams": 60
+    },
+    {
+     "food": "food_onion",
+     "grams": 20
+    }
+   ],
+   "steps": [
+    "Marinate the chicken in lemon, oregano, garlic and 1 tsp olive oil; skewer and grill.",
+    "Roast or boil the potatoes.",
+    "Serve in pita with tzatziki, tomato and red onion."
+   ],
+   "tips": [
+    "Lemon and oregano"
+   ]
+  },
+  {
+   "key": "recipe_cajun_turkey_burger",
+   "name": "Cajun turkey burger",
+   "cuisine": "American",
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "food_turkey_mince_7_fat_raw",
+     "grams": 130
+    },
+    {
+     "food": "food_burger_bun",
+     "grams": 52
+    },
+    {
+     "food": "food_potatoes_raw",
+     "grams": 250
+    },
+    {
+     "food": "food_onion",
+     "grams": 20
+    },
+    {
+     "food": "food_mustard",
+     "grams": 10
+    }
+   ],
+   "steps": [
+    "Mix the turkey with Cajun seasoning, garlic and onion; shape a patty and cook through.",
+    "Oven potato wedges with paprika and salt.",
+    "Serve in the bun with mustard, pickles and hot sauce."
+   ],
+   "tips": [
+    "Pickles and hot sauce"
+   ]
+  },
+  {
+   "key": "recipe_lemon_garlic_salmon",
+   "name": "Lemon-garlic salmon",
+   "cuisine": "Mediterranean",
+   "servings": 1,
+   "ingredients": [
+    {
+     "food": "food_salmon_raw",
+     "grams": 125
+    },
+    {
+     "food": "food_potatoes_raw",
+     "grams": 350
+    },
+    {
+     "food": "food_tzatziki",
+     "grams": 50
+    },
+    {
+     "food": "food_lemon_juice",
+     "grams": 10
+    },
+    {
+     "food": "food_garlic",
+     "grams": 3
+    }
+   ],
+   "steps": [
+    "Season the salmon with lemon, garlic, dill and black pepper; bake or pan-sear.",
+    "Boil or roast the potatoes.",
+    "Serve with tzatziki."
+   ],
+   "tips": [
+    "Dill and lemon"
+   ]
+  }
+ ]
+}
