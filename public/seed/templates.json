@@ -1,0 +1,3106 @@
+{
+ "patterns": {
+  "squat": {
+   "muscles": {
+    "quads": 1,
+    "glutes": 0.5
+   },
+   "fallback": null,
+   "candidates": [
+    "back_squat",
+    "hack_squat",
+    "leg_press",
+    "pendulum_squat",
+    "smith_squat",
+    "belt_squat",
+    "goblet_squat"
+   ]
+  },
+  "hinge": {
+   "muscles": {
+    "hamstrings": 1,
+    "glutes": 1,
+    "lower_back": 0.5
+   },
+   "fallback": null,
+   "candidates": [
+    "rdl",
+    "db_rdl",
+    "smith_rdl",
+    "cable_pull_through",
+    "back_extension"
+   ]
+  },
+  "horizontal_press": {
+   "muscles": {
+    "chest": 1,
+    "triceps": 0.5,
+    "front_delts": 0.5
+   },
+   "fallback": null,
+   "candidates": [
+    "bench",
+    "db_bench",
+    "machine_chest_press",
+    "smith_bench",
+    "push_up"
+   ]
+  },
+  "incline_press": {
+   "muscles": {
+    "chest": 1,
+    "front_delts": 0.5,
+    "triceps": 0.5
+   },
+   "fallback": "horizontal_press",
+   "candidates": [
+    "incline_db_press",
+    "incline_machine_press",
+    "smith_incline_bench",
+    "incline_bench"
+   ]
+  },
+  "vertical_press": {
+   "muscles": {
+    "front_delts": 1,
+    "side_delts": 0.5,
+    "triceps": 0.5
+   },
+   "fallback": null,
+   "candidates": [
+    "db_shoulder_press",
+    "machine_shoulder_press",
+    "overhead_press",
+    "smith_shoulder_press",
+    "cable_shoulder_press"
+   ]
+  },
+  "horizontal_pull": {
+   "muscles": {
+    "back": 1,
+    "biceps": 0.5,
+    "rear_delts": 0.5
+   },
+   "fallback": null,
+   "candidates": [
+    "chest_supported_row",
+    "seated_cable_row",
+    "machine_row",
+    "chest_supported_db_row",
+    "db_row",
+    "inverted_row"
+   ]
+  },
+  "vertical_pull": {
+   "muscles": {
+    "back": 1,
+    "biceps": 0.5
+   },
+   "fallback": null,
+   "candidates": [
+    "lat_pulldown",
+    "pull_up",
+    "machine_lat_pulldown",
+    "close_grip_pulldown",
+    "chin_up",
+    "db_pullover"
+   ]
+  },
+  "single_leg": {
+   "muscles": {
+    "quads": 1,
+    "glutes": 1
+   },
+   "fallback": "squat",
+   "candidates": [
+    "bulgarian_split_squat",
+    "smith_split_squat",
+    "db_lunge",
+    "step_up"
+   ]
+  },
+  "knee_flexion": {
+   "muscles": {
+    "hamstrings": 1
+   },
+   "fallback": "hinge",
+   "candidates": [
+    "seated_leg_curl",
+    "lying_leg_curl",
+    "standing_leg_curl",
+    "glute_ham_raise",
+    "nordic_curl"
+   ]
+  },
+  "knee_extension": {
+   "muscles": {
+    "quads": 1
+   },
+   "fallback": null,
+   "candidates": [
+    "leg_extension",
+    "single_leg_extension",
+    "sissy_squat"
+   ]
+  },
+  "hip_extension": {
+   "muscles": {
+    "glutes": 1,
+    "hamstrings": 0.5
+   },
+   "fallback": "hinge",
+   "candidates": [
+    "hip_thrust",
+    "hip_thrust_machine",
+    "glute_bridge"
+   ]
+  },
+  "calf": {
+   "muscles": {
+    "calves": 1
+   },
+   "fallback": null,
+   "candidates": [
+    "standing_calf_raise",
+    "leg_press_calf_raise",
+    "seated_calf_raise",
+    "smith_calf_raise",
+    "calf_press_machine",
+    "db_calf_raise"
+   ]
+  },
+  "lateral_raise": {
+   "muscles": {
+    "side_delts": 1
+   },
+   "fallback": null,
+   "candidates": [
+    "single_arm_cable_lateral",
+    "machine_lateral_raise",
+    "cable_lateral_raise",
+    "db_lateral_raise"
+   ]
+  },
+  "rear_delt": {
+   "muscles": {
+    "rear_delts": 1
+   },
+   "fallback": null,
+   "candidates": [
+    "reverse_pec_deck",
+    "face_pull",
+    "cable_rear_delt_fly",
+    "db_rear_delt_fly"
+   ]
+  },
+  "fly": {
+   "muscles": {
+    "chest": 1
+   },
+   "fallback": "horizontal_press",
+   "candidates": [
+    "pec_deck",
+    "cable_fly",
+    "db_fly",
+    "low_cable_fly"
+   ]
+  },
+  "biceps": {
+   "muscles": {
+    "biceps": 1
+   },
+   "fallback": null,
+   "candidates": [
+    "incline_db_curl",
+    "cable_curl",
+    "ez_curl",
+    "db_curl",
+    "machine_preacher_curl",
+    "hammer_curl"
+   ]
+  },
+  "triceps": {
+   "muscles": {
+    "triceps": 1
+   },
+   "fallback": null,
+   "candidates": [
+    "overhead_cable_triceps",
+    "triceps_pushdown",
+    "rope_pushdown",
+    "skull_crusher",
+    "db_overhead_triceps",
+    "machine_triceps_extension"
+   ]
+  },
+  "core": {
+   "muscles": {
+    "abs": 1
+   },
+   "fallback": null,
+   "candidates": [
+    "cable_crunch",
+    "hanging_leg_raise",
+    "ab_crunch_machine",
+    "captains_chair",
+    "decline_crunch"
+   ]
+  }
+ },
+ "tags": {
+  "bench": {
+   "needs": [
+    "barbell",
+    "rack",
+    "bench"
+   ],
+   "avoidIf": [
+    "shoulder"
+   ],
+   "technical": false
+  },
+  "chest_supported_row": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "incline_db_press": {
+   "needs": [
+    "dumbbells",
+    "bench"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "lat_pulldown": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "cable_lateral_raise": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "overhead_cable_triceps": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [
+    "elbow"
+   ],
+   "technical": false
+  },
+  "incline_db_curl": {
+   "needs": [
+    "dumbbells",
+    "bench"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "back_squat": {
+   "needs": [
+    "barbell",
+    "rack"
+   ],
+   "avoidIf": [
+    "knee",
+    "lower_back"
+   ],
+   "technical": true
+  },
+  "rdl": {
+   "needs": [
+    "barbell"
+   ],
+   "avoidIf": [
+    "lower_back"
+   ],
+   "technical": true
+  },
+  "leg_press": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "seated_leg_curl": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "standing_calf_raise": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "cable_crunch": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "db_shoulder_press": {
+   "needs": [
+    "dumbbells",
+    "bench"
+   ],
+   "avoidIf": [
+    "shoulder"
+   ],
+   "technical": false
+  },
+  "pull_up": {
+   "needs": [
+    "pullup_bar"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "machine_chest_press": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "seated_cable_row": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "pec_deck": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "cable_fly": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "machine_lateral_raise": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "reverse_pec_deck": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "ez_curl": {
+   "needs": [
+    "ez_bar"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "triceps_pushdown": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "hack_squat": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [
+    "knee"
+   ],
+   "technical": false
+  },
+  "front_squat": {
+   "needs": [
+    "barbell",
+    "rack"
+   ],
+   "avoidIf": [
+    "knee",
+    "lower_back",
+    "wrist"
+   ],
+   "technical": true
+  },
+  "hip_thrust": {
+   "needs": [
+    "barbell",
+    "bench"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "bulgarian_split_squat": {
+   "needs": [
+    "dumbbells",
+    "bench"
+   ],
+   "avoidIf": [
+    "hip",
+    "knee"
+   ],
+   "technical": false
+  },
+  "lying_leg_curl": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "leg_extension": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [
+    "knee"
+   ],
+   "technical": false
+  },
+  "seated_calf_raise": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "hanging_leg_raise": {
+   "needs": [
+    "pullup_bar"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "incline_machine_press": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "decline_machine_press": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "seated_dip_machine": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "smith_bench": {
+   "needs": [
+    "smith"
+   ],
+   "avoidIf": [
+    "shoulder"
+   ],
+   "technical": false
+  },
+  "smith_incline_bench": {
+   "needs": [
+    "smith"
+   ],
+   "avoidIf": [
+    "shoulder"
+   ],
+   "technical": false
+  },
+  "smith_decline_bench": {
+   "needs": [
+    "smith"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "machine_row": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "high_row_machine": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "low_row_machine": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "machine_lat_pulldown": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "pullover_machine": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "t_bar_row": {
+   "needs": [
+    "barbell"
+   ],
+   "avoidIf": [
+    "lower_back"
+   ],
+   "technical": false
+  },
+  "smith_row": {
+   "needs": [
+    "smith"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "back_extension": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [
+    "lower_back"
+   ],
+   "technical": false
+  },
+  "back_extension_machine": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "reverse_hyper": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "machine_shoulder_press": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [
+    "shoulder"
+   ],
+   "technical": false
+  },
+  "smith_shoulder_press": {
+   "needs": [
+    "smith"
+   ],
+   "avoidIf": [
+    "shoulder"
+   ],
+   "technical": false
+  },
+  "shrug_machine": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "smith_upright_row": {
+   "needs": [
+    "smith"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "machine_curl": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "machine_preacher_curl": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "machine_triceps_extension": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "smith_close_grip_bench": {
+   "needs": [
+    "smith"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "pendulum_squat": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [
+    "knee"
+   ],
+   "technical": false
+  },
+  "belt_squat": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "v_squat": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "seated_leg_press": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "smith_squat": {
+   "needs": [
+    "smith"
+   ],
+   "avoidIf": [
+    "knee"
+   ],
+   "technical": false
+  },
+  "smith_split_squat": {
+   "needs": [
+    "smith"
+   ],
+   "avoidIf": [
+    "hip",
+    "knee"
+   ],
+   "technical": false
+  },
+  "single_leg_extension": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [
+    "knee"
+   ],
+   "technical": false
+  },
+  "standing_leg_curl": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "glute_ham_raise": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "hip_abduction": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "hip_adduction": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "hip_thrust_machine": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "glute_kickback_machine": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "smith_rdl": {
+   "needs": [
+    "smith"
+   ],
+   "avoidIf": [
+    "lower_back"
+   ],
+   "technical": false
+  },
+  "leg_press_calf_raise": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "calf_press_machine": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "smith_calf_raise": {
+   "needs": [
+    "smith"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "donkey_calf_raise": {
+   "needs": [],
+   "avoidIf": [],
+   "technical": false
+  },
+  "ab_crunch_machine": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "rotary_torso": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "captains_chair": {
+   "needs": [
+    "machines"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "cable_crossover": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "low_cable_fly": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "incline_cable_fly": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "single_arm_cable_fly": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "cable_chest_press": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "close_grip_pulldown": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "v_bar_pulldown": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "underhand_pulldown": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "single_arm_pulldown": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "straight_arm_pulldown": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "single_arm_cable_row": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "kneeling_high_row": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "face_pull": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "cable_rear_delt_fly": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "cable_front_raise": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "single_arm_cable_lateral": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "cable_upright_row": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "cable_shoulder_press": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [
+    "shoulder"
+   ],
+   "technical": false
+  },
+  "cable_external_rotation": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "cable_shrug": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "cable_curl": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "rope_hammer_curl": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "cable_preacher_curl": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "high_cable_curl": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "single_arm_cable_curl": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "reverse_cable_curl": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "rope_pushdown": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "v_bar_pushdown": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "reverse_grip_pushdown": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "single_arm_pushdown": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "cable_glute_kickback": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "cable_pull_through": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "cable_hip_adduction": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "cable_woodchop": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "pallof_press": {
+   "needs": [
+    "cable"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "deadlift": {
+   "needs": [
+    "barbell"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "sumo_deadlift": {
+   "needs": [
+    "barbell"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "trap_bar_deadlift": {
+   "needs": [],
+   "avoidIf": [],
+   "technical": false
+  },
+  "overhead_press": {
+   "needs": [
+    "barbell",
+    "rack"
+   ],
+   "avoidIf": [
+    "shoulder"
+   ],
+   "technical": true
+  },
+  "barbell_row": {
+   "needs": [
+    "barbell"
+   ],
+   "avoidIf": [
+    "lower_back"
+   ],
+   "technical": true
+  },
+  "db_row": {
+   "needs": [
+    "dumbbells",
+    "bench"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "chest_supported_db_row": {
+   "needs": [
+    "dumbbells",
+    "bench"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "db_bench": {
+   "needs": [
+    "dumbbells",
+    "bench"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "incline_bench": {
+   "needs": [
+    "barbell",
+    "rack",
+    "bench"
+   ],
+   "avoidIf": [
+    "shoulder"
+   ],
+   "technical": false
+  },
+  "decline_bench": {
+   "needs": [
+    "barbell"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "db_fly": {
+   "needs": [
+    "dumbbells",
+    "bench"
+   ],
+   "avoidIf": [
+    "shoulder"
+   ],
+   "technical": false
+  },
+  "incline_db_fly": {
+   "needs": [
+    "dumbbells"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "db_pullover": {
+   "needs": [
+    "dumbbells",
+    "bench"
+   ],
+   "avoidIf": [
+    "shoulder"
+   ],
+   "technical": false
+  },
+  "dips": {
+   "needs": [
+    "dip_station"
+   ],
+   "avoidIf": [
+    "shoulder"
+   ],
+   "technical": false
+  },
+  "push_up": {
+   "needs": [],
+   "avoidIf": [
+    "wrist"
+   ],
+   "technical": false
+  },
+  "chin_up": {
+   "needs": [
+    "pullup_bar"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "inverted_row": {
+   "needs": [
+    "barbell",
+    "rack"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "arnold_press": {
+   "needs": [
+    "dumbbells"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "db_lateral_raise": {
+   "needs": [
+    "dumbbells"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "db_front_raise": {
+   "needs": [
+    "dumbbells"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "db_rear_delt_fly": {
+   "needs": [
+    "dumbbells",
+    "bench"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "barbell_shrug": {
+   "needs": [
+    "barbell"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "db_shrug": {
+   "needs": [
+    "dumbbells"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "barbell_curl": {
+   "needs": [
+    "barbell"
+   ],
+   "avoidIf": [
+    "wrist"
+   ],
+   "technical": false
+  },
+  "db_curl": {
+   "needs": [
+    "dumbbells"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "hammer_curl": {
+   "needs": [
+    "dumbbells"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "preacher_curl": {
+   "needs": [
+    "ez_bar",
+    "bench"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "concentration_curl": {
+   "needs": [
+    "dumbbells"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "spider_curl": {
+   "needs": [
+    "ez_bar"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "skull_crusher": {
+   "needs": [
+    "ez_bar",
+    "bench"
+   ],
+   "avoidIf": [
+    "elbow",
+    "wrist"
+   ],
+   "technical": false
+  },
+  "close_grip_bench": {
+   "needs": [
+    "barbell"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "db_overhead_triceps": {
+   "needs": [
+    "dumbbells"
+   ],
+   "avoidIf": [
+    "elbow"
+   ],
+   "technical": false
+  },
+  "db_kickback": {
+   "needs": [
+    "dumbbells"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "goblet_squat": {
+   "needs": [
+    "dumbbells"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "db_lunge": {
+   "needs": [
+    "dumbbells"
+   ],
+   "avoidIf": [
+    "hip",
+    "knee"
+   ],
+   "technical": false
+  },
+  "walking_lunge": {
+   "needs": [
+    "barbell"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "step_up": {
+   "needs": [
+    "dumbbells",
+    "bench"
+   ],
+   "avoidIf": [
+    "hip",
+    "knee"
+   ],
+   "technical": false
+  },
+  "db_rdl": {
+   "needs": [
+    "dumbbells"
+   ],
+   "avoidIf": [
+    "lower_back"
+   ],
+   "technical": false
+  },
+  "good_morning": {
+   "needs": [
+    "barbell"
+   ],
+   "avoidIf": [
+    "lower_back"
+   ],
+   "technical": false
+  },
+  "glute_bridge": {
+   "needs": [
+    "barbell"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "sissy_squat": {
+   "needs": [],
+   "avoidIf": [
+    "knee"
+   ],
+   "technical": false
+  },
+  "wrist_curl": {
+   "needs": [
+    "barbell"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "farmers_walk": {
+   "needs": [],
+   "avoidIf": [],
+   "technical": false
+  },
+  "kb_swing": {
+   "needs": [
+    "kettlebell"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "ab_wheel": {
+   "needs": [],
+   "avoidIf": [],
+   "technical": false
+  },
+  "decline_crunch": {
+   "needs": [
+    "bench"
+   ],
+   "avoidIf": [],
+   "technical": false
+  },
+  "russian_twist": {
+   "needs": [],
+   "avoidIf": [],
+   "technical": false
+  },
+  "nordic_curl": {
+   "needs": [],
+   "avoidIf": [
+    "knee"
+   ],
+   "technical": false
+  },
+  "db_calf_raise": {
+   "needs": [
+    "dumbbells"
+   ],
+   "avoidIf": [],
+   "technical": false
+  }
+ },
+ "roles": {
+  "main": {
+   "beginner": [
+    8,
+    12,
+    2,
+    3
+   ],
+   "intermediate": [
+    5,
+    8,
+    2,
+    2
+   ],
+   "rest": [
+    120,
+    180
+   ]
+  },
+  "compound": {
+   "beginner": [
+    8,
+    12,
+    2,
+    2
+   ],
+   "intermediate": [
+    8,
+    12,
+    1,
+    2
+   ],
+   "rest": [
+    120,
+    180
+   ]
+  },
+  "isolation": {
+   "beginner": [
+    10,
+    15,
+    1,
+    2
+   ],
+   "intermediate": [
+    10,
+    15,
+    0,
+    1
+   ],
+   "rest": [
+    90,
+    120
+   ]
+  },
+  "small": {
+   "beginner": [
+    12,
+    20,
+    1,
+    2
+   ],
+   "intermediate": [
+    12,
+    20,
+    0,
+    1
+   ],
+   "rest": [
+    60,
+    90
+   ]
+  }
+ },
+ "blocks": {
+  "8": [
+   {
+    "weekFrom": 1,
+    "weekTo": 2,
+    "type": "learn",
+    "setFactor": 1.0,
+    "rirOverride": null,
+    "message": "Stop at 2–3 RIR and find your working weights."
+   },
+   {
+    "weekFrom": 3,
+    "weekTo": 7,
+    "type": "normal",
+    "setFactor": 1.0,
+    "rirOverride": null,
+    "message": null
+   },
+   {
+    "weekFrom": 8,
+    "weekTo": 8,
+    "type": "deload",
+    "setFactor": 0.5,
+    "rirOverride": "3–4",
+    "message": "Deload: half the sets, same weights."
+   }
+  ],
+  "12": [
+   {
+    "weekFrom": 1,
+    "weekTo": 2,
+    "type": "learn",
+    "setFactor": 1.0,
+    "rirOverride": null,
+    "message": "Stop at 2–3 RIR and find your working weights."
+   },
+   {
+    "weekFrom": 3,
+    "weekTo": 6,
+    "type": "normal",
+    "setFactor": 1.0,
+    "rirOverride": null,
+    "message": null
+   },
+   {
+    "weekFrom": 7,
+    "weekTo": 7,
+    "type": "deload",
+    "setFactor": 0.5,
+    "rirOverride": "3–4",
+    "message": "Deload: half the sets, same weights."
+   },
+   {
+    "weekFrom": 8,
+    "weekTo": 11,
+    "type": "addVolume",
+    "setFactor": 1.0,
+    "rirOverride": null,
+    "message": "Add 1 set to 2–3 lagging muscles?"
+   },
+   {
+    "weekFrom": 12,
+    "weekTo": 12,
+    "type": "deload",
+    "setFactor": 0.5,
+    "rirOverride": "3–4",
+    "message": "Deload and review the block."
+   }
+  ]
+ },
+ "templates": [
+  {
+   "key": "fb2",
+   "version": 1,
+   "name": "Full body 2-day",
+   "level": "both",
+   "weeks": 8,
+   "warmup": "5 min bike or brisk walk, then 2–3 lighter ramp-up sets on the first lift.",
+   "days": [
+    {
+     "name": "Full body A",
+     "slots": [
+      {
+       "pattern": "squat",
+       "role": "main",
+       "sets": 3,
+       "prefer": "leg_press"
+      },
+      {
+       "pattern": "horizontal_press",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "machine_chest_press"
+      },
+      {
+       "pattern": "horizontal_pull",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "seated_cable_row"
+      },
+      {
+       "pattern": "knee_flexion",
+       "role": "isolation",
+       "sets": 2
+      },
+      {
+       "pattern": "lateral_raise",
+       "role": "small",
+       "sets": 2
+      },
+      {
+       "pattern": "biceps",
+       "role": "isolation",
+       "sets": 2
+      }
+     ]
+    },
+    {
+     "name": "Full body B",
+     "slots": [
+      {
+       "pattern": "hinge",
+       "role": "main",
+       "sets": 3
+      },
+      {
+       "pattern": "vertical_pull",
+       "role": "compound",
+       "sets": 3
+      },
+      {
+       "pattern": "incline_press",
+       "role": "compound",
+       "sets": 3
+      },
+      {
+       "pattern": "knee_extension",
+       "role": "isolation",
+       "sets": 2
+      },
+      {
+       "pattern": "lateral_raise",
+       "role": "small",
+       "sets": 2
+      },
+      {
+       "pattern": "triceps",
+       "role": "isolation",
+       "sets": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fb3_b",
+   "version": 1,
+   "name": "Full body 3-day",
+   "level": "beginner",
+   "weeks": 8,
+   "warmup": "5 min bike or brisk walk, then 2–3 lighter ramp-up sets on the first lift.",
+   "days": [
+    {
+     "name": "Full body A",
+     "slots": [
+      {
+       "pattern": "squat",
+       "role": "main",
+       "sets": 3
+      },
+      {
+       "pattern": "horizontal_press",
+       "role": "compound",
+       "sets": 3
+      },
+      {
+       "pattern": "horizontal_pull",
+       "role": "compound",
+       "sets": 3
+      },
+      {
+       "pattern": "knee_flexion",
+       "role": "isolation",
+       "sets": 2
+      },
+      {
+       "pattern": "lateral_raise",
+       "role": "small",
+       "sets": 2
+      },
+      {
+       "pattern": "core",
+       "role": "small",
+       "sets": 2
+      }
+     ]
+    },
+    {
+     "name": "Full body B",
+     "slots": [
+      {
+       "pattern": "hinge",
+       "role": "main",
+       "sets": 3
+      },
+      {
+       "pattern": "vertical_pull",
+       "role": "compound",
+       "sets": 3
+      },
+      {
+       "pattern": "incline_press",
+       "role": "compound",
+       "sets": 3
+      },
+      {
+       "pattern": "knee_flexion",
+       "role": "isolation",
+       "sets": 3
+      },
+      {
+       "pattern": "biceps",
+       "role": "isolation",
+       "sets": 2
+      },
+      {
+       "pattern": "triceps",
+       "role": "isolation",
+       "sets": 2
+      }
+     ]
+    },
+    {
+     "name": "Full body C",
+     "slots": [
+      {
+       "pattern": "squat",
+       "role": "main",
+       "sets": 3,
+       "prefer": "leg_press"
+      },
+      {
+       "pattern": "horizontal_press",
+       "role": "compound",
+       "sets": 2,
+       "prefer": "machine_chest_press"
+      },
+      {
+       "pattern": "vertical_pull",
+       "role": "compound",
+       "sets": 3
+      },
+      {
+       "pattern": "knee_extension",
+       "role": "isolation",
+       "sets": 2
+      },
+      {
+       "pattern": "lateral_raise",
+       "role": "small",
+       "sets": 2
+      },
+      {
+       "pattern": "calf",
+       "role": "small",
+       "sets": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fb3_i",
+   "version": 1,
+   "name": "Full body 3-day",
+   "level": "intermediate",
+   "weeks": 12,
+   "warmup": "5 min bike or brisk walk, then 2–3 lighter ramp-up sets on the first lift.",
+   "days": [
+    {
+     "name": "Full body A",
+     "slots": [
+      {
+       "pattern": "squat",
+       "role": "main",
+       "sets": 4
+      },
+      {
+       "pattern": "horizontal_press",
+       "role": "compound",
+       "sets": 4
+      },
+      {
+       "pattern": "horizontal_pull",
+       "role": "compound",
+       "sets": 3
+      },
+      {
+       "pattern": "knee_flexion",
+       "role": "isolation",
+       "sets": 3
+      },
+      {
+       "pattern": "lateral_raise",
+       "role": "small",
+       "sets": 3
+      },
+      {
+       "pattern": "triceps",
+       "role": "isolation",
+       "sets": 2
+      }
+     ]
+    },
+    {
+     "name": "Full body B",
+     "slots": [
+      {
+       "pattern": "hinge",
+       "role": "main",
+       "sets": 4
+      },
+      {
+       "pattern": "vertical_pull",
+       "role": "compound",
+       "sets": 4
+      },
+      {
+       "pattern": "incline_press",
+       "role": "compound",
+       "sets": 3
+      },
+      {
+       "pattern": "knee_extension",
+       "role": "isolation",
+       "sets": 3
+      },
+      {
+       "pattern": "lateral_raise",
+       "role": "small",
+       "sets": 3
+      },
+      {
+       "pattern": "biceps",
+       "role": "isolation",
+       "sets": 3
+      }
+     ]
+    },
+    {
+     "name": "Full body C",
+     "slots": [
+      {
+       "pattern": "single_leg",
+       "role": "main",
+       "sets": 4
+      },
+      {
+       "pattern": "horizontal_press",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "machine_chest_press"
+      },
+      {
+       "pattern": "horizontal_pull",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "seated_cable_row"
+      },
+      {
+       "pattern": "knee_flexion",
+       "role": "isolation",
+       "sets": 3
+      },
+      {
+       "pattern": "rear_delt",
+       "role": "small",
+       "sets": 2
+      },
+      {
+       "pattern": "calf",
+       "role": "small",
+       "sets": 3
+      },
+      {
+       "pattern": "biceps",
+       "role": "isolation",
+       "sets": 2
+      },
+      {
+       "pattern": "triceps",
+       "role": "isolation",
+       "sets": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ul4_b",
+   "version": 1,
+   "name": "Upper/Lower 4-day",
+   "level": "beginner",
+   "weeks": 8,
+   "warmup": "5 min bike or brisk walk, then 2–3 lighter ramp-up sets on the first lift.",
+   "days": [
+    {
+     "name": "Upper A",
+     "slots": [
+      {
+       "pattern": "horizontal_press",
+       "role": "main",
+       "sets": 3
+      },
+      {
+       "pattern": "horizontal_pull",
+       "role": "compound",
+       "sets": 3
+      },
+      {
+       "pattern": "vertical_press",
+       "role": "compound",
+       "sets": 2
+      },
+      {
+       "pattern": "vertical_pull",
+       "role": "compound",
+       "sets": 3
+      },
+      {
+       "pattern": "lateral_raise",
+       "role": "small",
+       "sets": 2
+      },
+      {
+       "pattern": "biceps",
+       "role": "isolation",
+       "sets": 2
+      }
+     ]
+    },
+    {
+     "name": "Lower A",
+     "slots": [
+      {
+       "pattern": "squat",
+       "role": "main",
+       "sets": 3
+      },
+      {
+       "pattern": "hinge",
+       "role": "compound",
+       "sets": 3
+      },
+      {
+       "pattern": "knee_flexion",
+       "role": "isolation",
+       "sets": 2
+      },
+      {
+       "pattern": "knee_extension",
+       "role": "isolation",
+       "sets": 2
+      },
+      {
+       "pattern": "calf",
+       "role": "small",
+       "sets": 3
+      },
+      {
+       "pattern": "core",
+       "role": "small",
+       "sets": 2
+      }
+     ]
+    },
+    {
+     "name": "Upper B",
+     "slots": [
+      {
+       "pattern": "incline_press",
+       "role": "main",
+       "sets": 3
+      },
+      {
+       "pattern": "vertical_pull",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "pull_up"
+      },
+      {
+       "pattern": "horizontal_press",
+       "role": "compound",
+       "sets": 2,
+       "prefer": "machine_chest_press"
+      },
+      {
+       "pattern": "horizontal_pull",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "seated_cable_row"
+      },
+      {
+       "pattern": "lateral_raise",
+       "role": "small",
+       "sets": 2
+      },
+      {
+       "pattern": "triceps",
+       "role": "isolation",
+       "sets": 2
+      }
+     ]
+    },
+    {
+     "name": "Lower B",
+     "slots": [
+      {
+       "pattern": "hinge",
+       "role": "main",
+       "sets": 3
+      },
+      {
+       "pattern": "squat",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "leg_press"
+      },
+      {
+       "pattern": "single_leg",
+       "role": "compound",
+       "sets": 2
+      },
+      {
+       "pattern": "knee_flexion",
+       "role": "isolation",
+       "sets": 2
+      },
+      {
+       "pattern": "calf",
+       "role": "small",
+       "sets": 3
+      },
+      {
+       "pattern": "core",
+       "role": "small",
+       "sets": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ul4_i",
+   "version": 1,
+   "name": "Upper/Lower 4-day",
+   "level": "intermediate",
+   "weeks": 12,
+   "warmup": "5 min bike or brisk walk, then 2–3 lighter ramp-up sets on the first lift.",
+   "days": [
+    {
+     "name": "Upper A",
+     "slots": [
+      {
+       "pattern": "horizontal_press",
+       "role": "main",
+       "sets": 4,
+       "prefer": "bench",
+       "reps": [
+        5,
+        8
+       ],
+       "rir": [
+        2,
+        2
+       ],
+       "rest": [
+        120,
+        180
+       ],
+       "superset": null,
+       "note": null,
+       "alts": []
+      },
+      {
+       "pattern": "horizontal_pull",
+       "role": "compound",
+       "sets": 4,
+       "prefer": "chest_supported_row",
+       "reps": [
+        6,
+        10
+       ],
+       "rir": [
+        1,
+        2
+       ],
+       "rest": [
+        120,
+        180
+       ],
+       "superset": null,
+       "note": "Machine or T-bar",
+       "alts": []
+      },
+      {
+       "pattern": "incline_press",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "incline_db_press",
+       "reps": [
+        8,
+        12
+       ],
+       "rir": [
+        1,
+        2
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": null,
+       "note": null,
+       "alts": []
+      },
+      {
+       "pattern": "vertical_pull",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "lat_pulldown",
+       "reps": [
+        8,
+        12
+       ],
+       "rir": [
+        1,
+        1
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": null,
+       "note": "Wide or neutral grip",
+       "alts": []
+      },
+      {
+       "pattern": "lateral_raise",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "single_arm_cable_lateral",
+       "reps": [
+        12,
+        20
+       ],
+       "rir": [
+        0,
+        1
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": null,
+       "note": "Reps per arm. Cable from behind, start with the arm across your body",
+       "alts": [
+        "cable_lateral_raise"
+       ]
+      },
+      {
+       "pattern": "triceps",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "overhead_cable_triceps",
+       "reps": [
+        10,
+        15
+       ],
+       "rir": [
+        0,
+        1
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": null,
+       "note": null,
+       "alts": []
+      },
+      {
+       "pattern": "biceps",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "incline_db_curl",
+       "reps": [
+        10,
+        15
+       ],
+       "rir": [
+        0,
+        1
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": null,
+       "note": null,
+       "alts": []
+      }
+     ]
+    },
+    {
+     "name": "Lower A",
+     "slots": [
+      {
+       "pattern": "squat",
+       "role": "main",
+       "sets": 4,
+       "prefer": "back_squat",
+       "reps": [
+        5,
+        8
+       ],
+       "rir": [
+        2,
+        2
+       ],
+       "rest": [
+        120,
+        180
+       ],
+       "superset": null,
+       "note": null,
+       "alts": []
+      },
+      {
+       "pattern": "hinge",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "rdl",
+       "reps": [
+        6,
+        10
+       ],
+       "rir": [
+        2,
+        2
+       ],
+       "rest": [
+        120,
+        180
+       ],
+       "superset": null,
+       "note": null,
+       "alts": []
+      },
+      {
+       "pattern": "squat",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "leg_press",
+       "reps": [
+        10,
+        15
+       ],
+       "rir": [
+        1,
+        1
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": null,
+       "note": null,
+       "alts": []
+      },
+      {
+       "pattern": "knee_flexion",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "seated_leg_curl",
+       "reps": [
+        10,
+        15
+       ],
+       "rir": [
+        0,
+        1
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": null,
+       "note": null,
+       "alts": []
+      },
+      {
+       "pattern": "calf",
+       "role": "compound",
+       "sets": 4,
+       "prefer": "standing_calf_raise",
+       "reps": [
+        10,
+        15
+       ],
+       "rir": [
+        0,
+        1
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": null,
+       "note": "2 s pause at the bottom",
+       "alts": []
+      },
+      {
+       "pattern": "core",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "cable_crunch",
+       "reps": [
+        10,
+        15
+       ],
+       "rir": [
+        1,
+        1
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": null,
+       "note": null,
+       "alts": []
+      }
+     ]
+    },
+    {
+     "name": "Upper B",
+     "slots": [
+      {
+       "pattern": "vertical_press",
+       "role": "main",
+       "sets": 3,
+       "prefer": "db_shoulder_press",
+       "reps": [
+        6,
+        10
+       ],
+       "rir": [
+        2,
+        2
+       ],
+       "rest": [
+        120,
+        180
+       ],
+       "superset": null,
+       "note": null,
+       "alts": []
+      },
+      {
+       "pattern": "vertical_pull",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "pull_up",
+       "reps": [
+        6,
+        10
+       ],
+       "rir": [
+        1,
+        2
+       ],
+       "rest": [
+        120,
+        180
+       ],
+       "superset": null,
+       "note": "Weighted once 10+ is easy, or assisted",
+       "alts": []
+      },
+      {
+       "pattern": "horizontal_press",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "machine_chest_press",
+       "reps": [
+        8,
+        12
+       ],
+       "rir": [
+        0,
+        1
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": null,
+       "note": null,
+       "alts": []
+      },
+      {
+       "pattern": "horizontal_pull",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "seated_cable_row",
+       "reps": [
+        10,
+        12
+       ],
+       "rir": [
+        1,
+        1
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": null,
+       "note": null,
+       "alts": []
+      },
+      {
+       "pattern": "fly",
+       "role": "compound",
+       "sets": 2,
+       "prefer": "pec_deck",
+       "reps": [
+        12,
+        15
+       ],
+       "rir": [
+        0,
+        0
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": null,
+       "note": null,
+       "alts": [
+        "cable_fly"
+       ]
+      },
+      {
+       "pattern": "lateral_raise",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "machine_lateral_raise",
+       "reps": [
+        12,
+        20
+       ],
+       "rir": [
+        0,
+        0
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": null,
+       "note": null,
+       "alts": []
+      },
+      {
+       "pattern": "rear_delt",
+       "role": "compound",
+       "sets": 2,
+       "prefer": "reverse_pec_deck",
+       "reps": [
+        15,
+        20
+       ],
+       "rir": [
+        0,
+        0
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": null,
+       "note": "Rear delts",
+       "alts": []
+      },
+      {
+       "pattern": "biceps",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "machine_preacher_curl",
+       "reps": [
+        8,
+        12
+       ],
+       "rir": [
+        0,
+        1
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": "A",
+       "note": "Let the arms go almost straight at the bottom",
+       "alts": [
+        "preacher_curl",
+        "ez_curl"
+       ]
+      },
+      {
+       "pattern": "triceps",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "triceps_pushdown",
+       "reps": [
+        8,
+        12
+       ],
+       "rir": [
+        0,
+        1
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": "A",
+       "note": null,
+       "alts": []
+      }
+     ]
+    },
+    {
+     "name": "Lower B",
+     "slots": [
+      {
+       "pattern": "squat",
+       "role": "main",
+       "sets": 3,
+       "prefer": "hack_squat",
+       "reps": [
+        6,
+        10
+       ],
+       "rir": [
+        2,
+        2
+       ],
+       "rest": [
+        120,
+        180
+       ],
+       "superset": null,
+       "note": null,
+       "alts": [
+        "front_squat"
+       ]
+      },
+      {
+       "pattern": "hip_extension",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "hip_thrust",
+       "reps": [
+        8,
+        12
+       ],
+       "rir": [
+        1,
+        2
+       ],
+       "rest": [
+        120,
+        180
+       ],
+       "superset": null,
+       "note": null,
+       "alts": []
+      },
+      {
+       "pattern": "single_leg",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "bulgarian_split_squat",
+       "reps": [
+        8,
+        12
+       ],
+       "rir": [
+        1,
+        2
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": null,
+       "note": "Reps per leg",
+       "alts": []
+      },
+      {
+       "pattern": "knee_flexion",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "seated_leg_curl",
+       "reps": [
+        10,
+        15
+       ],
+       "rir": [
+        0,
+        1
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": null,
+       "note": "Lean forward a little for a deeper stretch",
+       "alts": [
+        "lying_leg_curl"
+       ]
+      },
+      {
+       "pattern": "knee_extension",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "leg_extension",
+       "reps": [
+        12,
+        15
+       ],
+       "rir": [
+        0,
+        0
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": null,
+       "note": null,
+       "alts": []
+      },
+      {
+       "pattern": "calf",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "leg_press_calf_raise",
+       "reps": [
+        12,
+        20
+       ],
+       "rir": [
+        0,
+        0
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": null,
+       "note": "Knees straight, 2 s pause at the bottom",
+       "alts": [
+        "seated_calf_raise"
+       ]
+      },
+      {
+       "pattern": "core",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "hanging_leg_raise",
+       "reps": [
+        10,
+        15
+       ],
+       "rir": [
+        1,
+        1
+       ],
+       "rest": [
+        90,
+        120
+       ],
+       "superset": null,
+       "note": null,
+       "alts": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ulppl5",
+   "version": 1,
+   "name": "Upper/Lower + Push/Pull/Legs 5-day",
+   "level": "intermediate",
+   "weeks": 12,
+   "warmup": "5 min bike or brisk walk, then 2–3 lighter ramp-up sets on the first lift.",
+   "days": [
+    {
+     "name": "Upper",
+     "slots": [
+      {
+       "pattern": "horizontal_press",
+       "role": "main",
+       "sets": 3
+      },
+      {
+       "pattern": "horizontal_pull",
+       "role": "compound",
+       "sets": 3
+      },
+      {
+       "pattern": "vertical_press",
+       "role": "compound",
+       "sets": 2
+      },
+      {
+       "pattern": "vertical_pull",
+       "role": "compound",
+       "sets": 3
+      },
+      {
+       "pattern": "lateral_raise",
+       "role": "small",
+       "sets": 3
+      },
+      {
+       "pattern": "biceps",
+       "role": "isolation",
+       "sets": 2
+      },
+      {
+       "pattern": "triceps",
+       "role": "isolation",
+       "sets": 2
+      }
+     ]
+    },
+    {
+     "name": "Lower",
+     "slots": [
+      {
+       "pattern": "squat",
+       "role": "main",
+       "sets": 3
+      },
+      {
+       "pattern": "hinge",
+       "role": "compound",
+       "sets": 3
+      },
+      {
+       "pattern": "knee_flexion",
+       "role": "isolation",
+       "sets": 3
+      },
+      {
+       "pattern": "knee_extension",
+       "role": "isolation",
+       "sets": 2
+      },
+      {
+       "pattern": "calf",
+       "role": "small",
+       "sets": 3
+      }
+     ]
+    },
+    {
+     "name": "Push",
+     "slots": [
+      {
+       "pattern": "incline_press",
+       "role": "main",
+       "sets": 3
+      },
+      {
+       "pattern": "horizontal_press",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "machine_chest_press"
+      },
+      {
+       "pattern": "fly",
+       "role": "isolation",
+       "sets": 2
+      },
+      {
+       "pattern": "lateral_raise",
+       "role": "small",
+       "sets": 3
+      },
+      {
+       "pattern": "triceps",
+       "role": "isolation",
+       "sets": 3
+      }
+     ]
+    },
+    {
+     "name": "Pull",
+     "slots": [
+      {
+       "pattern": "vertical_pull",
+       "role": "main",
+       "sets": 3,
+       "prefer": "pull_up"
+      },
+      {
+       "pattern": "horizontal_pull",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "seated_cable_row"
+      },
+      {
+       "pattern": "rear_delt",
+       "role": "small",
+       "sets": 3
+      },
+      {
+       "pattern": "biceps",
+       "role": "isolation",
+       "sets": 3
+      },
+      {
+       "pattern": "core",
+       "role": "small",
+       "sets": 2
+      }
+     ]
+    },
+    {
+     "name": "Legs",
+     "slots": [
+      {
+       "pattern": "squat",
+       "role": "main",
+       "sets": 3,
+       "prefer": "hack_squat"
+      },
+      {
+       "pattern": "hip_extension",
+       "role": "compound",
+       "sets": 3
+      },
+      {
+       "pattern": "single_leg",
+       "role": "compound",
+       "sets": 2
+      },
+      {
+       "pattern": "knee_flexion",
+       "role": "isolation",
+       "sets": 3
+      },
+      {
+       "pattern": "calf",
+       "role": "small",
+       "sets": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ppl6",
+   "version": 1,
+   "name": "Push/Pull/Legs 6-day",
+   "level": "intermediate",
+   "weeks": 12,
+   "warmup": "5 min bike or brisk walk, then 2–3 lighter ramp-up sets on the first lift.",
+   "days": [
+    {
+     "name": "Push A",
+     "slots": [
+      {
+       "pattern": "horizontal_press",
+       "role": "main",
+       "sets": 3
+      },
+      {
+       "pattern": "incline_press",
+       "role": "compound",
+       "sets": 3
+      },
+      {
+       "pattern": "vertical_press",
+       "role": "compound",
+       "sets": 2
+      },
+      {
+       "pattern": "lateral_raise",
+       "role": "small",
+       "sets": 3
+      },
+      {
+       "pattern": "triceps",
+       "role": "isolation",
+       "sets": 3
+      }
+     ]
+    },
+    {
+     "name": "Pull A",
+     "slots": [
+      {
+       "pattern": "vertical_pull",
+       "role": "main",
+       "sets": 3
+      },
+      {
+       "pattern": "horizontal_pull",
+       "role": "compound",
+       "sets": 3
+      },
+      {
+       "pattern": "rear_delt",
+       "role": "small",
+       "sets": 2
+      },
+      {
+       "pattern": "biceps",
+       "role": "isolation",
+       "sets": 3
+      }
+     ]
+    },
+    {
+     "name": "Legs A",
+     "slots": [
+      {
+       "pattern": "squat",
+       "role": "main",
+       "sets": 3
+      },
+      {
+       "pattern": "hinge",
+       "role": "compound",
+       "sets": 3
+      },
+      {
+       "pattern": "knee_flexion",
+       "role": "isolation",
+       "sets": 2
+      },
+      {
+       "pattern": "knee_extension",
+       "role": "isolation",
+       "sets": 2
+      },
+      {
+       "pattern": "calf",
+       "role": "small",
+       "sets": 3
+      }
+     ]
+    },
+    {
+     "name": "Push B",
+     "slots": [
+      {
+       "pattern": "incline_press",
+       "role": "main",
+       "sets": 3,
+       "prefer": "incline_machine_press"
+      },
+      {
+       "pattern": "horizontal_press",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "machine_chest_press"
+      },
+      {
+       "pattern": "vertical_press",
+       "role": "compound",
+       "sets": 2,
+       "prefer": "machine_shoulder_press"
+      },
+      {
+       "pattern": "lateral_raise",
+       "role": "small",
+       "sets": 3,
+       "prefer": "machine_lateral_raise"
+      },
+      {
+       "pattern": "triceps",
+       "role": "isolation",
+       "sets": 3,
+       "prefer": "triceps_pushdown"
+      }
+     ]
+    },
+    {
+     "name": "Pull B",
+     "slots": [
+      {
+       "pattern": "vertical_pull",
+       "role": "main",
+       "sets": 3,
+       "prefer": "pull_up"
+      },
+      {
+       "pattern": "horizontal_pull",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "seated_cable_row"
+      },
+      {
+       "pattern": "rear_delt",
+       "role": "small",
+       "sets": 2,
+       "prefer": "face_pull"
+      },
+      {
+       "pattern": "biceps",
+       "role": "isolation",
+       "sets": 3,
+       "prefer": "cable_curl"
+      }
+     ]
+    },
+    {
+     "name": "Legs B",
+     "slots": [
+      {
+       "pattern": "squat",
+       "role": "main",
+       "sets": 3,
+       "prefer": "hack_squat"
+      },
+      {
+       "pattern": "hinge",
+       "role": "compound",
+       "sets": 3,
+       "prefer": "db_rdl"
+      },
+      {
+       "pattern": "knee_flexion",
+       "role": "isolation",
+       "sets": 2,
+       "prefer": "lying_leg_curl"
+      },
+      {
+       "pattern": "knee_extension",
+       "role": "isolation",
+       "sets": 2
+      },
+      {
+       "pattern": "calf",
+       "role": "small",
+       "sets": 3,
+       "prefer": "leg_press_calf_raise"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
