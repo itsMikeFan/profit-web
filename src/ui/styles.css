@@ -238,6 +238,8 @@ button.card { padding: 0; font: inherit; width: 100%; cursor: pointer; }
 .w12 { flex: 1.2; } .w10 { flex: 1; } .w14 { flex: 1.4; min-width: 0; }
 .icon-btn.confirmed { background: var(--good); color: var(--bg); }
 .swap-list { max-height: 320px; overflow-y: auto; display: flex; flex-direction: column; }
+/* Rows clip their ripple (overflow: hidden), which lets flex shrink them to nothing in this capped list. */
+.swap-list > * { flex: none; }
 .exercise-photo { width: 100%; max-width: 480px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; align-self: center; background: #fff; cursor: pointer; }
 
 /* Settings: theme tiles (AppearanceSection.kt). */
